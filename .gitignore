@@ -1,0 +1,30 @@
+# Ignore Python cache/compiled files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Ignore virtual environments
+venv/
+.env/
+.venv/
+
+# Ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore data and figures
+*.csv
+*.tsv
+*.xlsx
+*.dat
+*.fig
+*.png
+*.jpg
+*.jpeg
+*.svg
+*.pdf
+*.stl
+*.txt
+
+# Ignore logs
+*.log
